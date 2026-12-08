@@ -1,0 +1,14 @@
+# Chặn tuyệt đối các file chứa mật khẩu, cấu hình máy chủ & API Key
+wp-config.php
+.env
+.env.*
+*.key
+*.pem
+*.sql
+*.bak
+*.log
+
+# Chặn thư mục hệ thống & file tạm của máy tính
+.DS_Store
+Thumbs.db
+node_modules/
