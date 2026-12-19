@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 function nhmd_hien_thi_cam_ket_apple() {
     ?>
     <div style="margin-top: 16px; padding: 14px 16px; background: #f5f5f7; border: 1px solid #e5e5e7; border-radius: 10px; font-size: 14px; line-height: 1.6; color: #1d1d1f;">
-        <strong style="display: block; margin-bottom: 6px; color: #0071e3;">Cam kết từ NHMD Apple Store</strong>
+        <strong style="display: block; margin-bottom: 6px; color: #0071e3;">Cam kết chính hãng từ DuxN Apple Store</strong>
         <div>✓ Sản phẩm chính hãng Apple VN/A, nguyên seal</div>
         <div>✓ Bảo hành chính hãng 12 tháng tại trung tâm ủy quyền</div>
         <div>✓ Hỗ trợ đổi trả trong 7 ngày nếu có lỗi nhà sản xuất</div>
