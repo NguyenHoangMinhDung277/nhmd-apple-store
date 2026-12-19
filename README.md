@@ -1,4 +1,4 @@
-# NHMD Apple Store — Đồ án Phần mềm Mã nguồn mở
+# DuxN Apple Store — Đồ án Phần mềm Mã nguồn mở
 
 - **Website chính thức:** https://nguyenhoangminhdung1.id.vn
 - **Nền tảng:** WordPress + WooCommerce (100% mã nguồn mở chính thống, không sử dụng theme/plugin nulled).
