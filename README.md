@@ -11,7 +11,7 @@
 
 ## 2. Cấu trúc mã nguồn tự phát triển
 
-- `nhmd-apple-cam-ket/nhmd-apple-cam-ket.php`: Plugin tự viết hiển thị khung cam kết hàng Apple chính hãng VN/A, bảo hành 12 tháng, đổi trả 7 ngày ngay dưới nút **Thêm vào giỏ hàng** thông qua hook `woocommerce_after_add_to_cart_form`.
+- `nhmd-apple-cam-ket/nhmd-apple-cam-ket.php`: Plugin tự viết hiển thị khung cam kết chính hãng từ DuxN Apple Store  ngay dưới nút **Thêm vào giỏ hàng** thông qua hook `woocommerce_after_add_to_cart_form`.
 
 ## 3. Bảng Giấy phép (Theme & Plugin sử dụng)
 
@@ -37,7 +37,7 @@
 ## 4. Ghi nguồn hình ảnh sản phẩm & bài viết
 
 - Ảnh sản phẩm iPhone / MacBook / iPad / Phụ kiện: Nguồn chính thức từ Apple Newsroom / Apple.com (phục vụ mục đích học tập).
-- 
+- Ảnh home-page-cta-ipad, product-7 và logo DuxN: dùng từ thư viện WordPress hiện có; nguồn gốc ban đầu chưa xác minh.
 ## 5. Hạng mục điểm cộng (+1đ)
 
 - **Chatbot AI tư vấn Apple:** Tích hợp plugin AI Engine kết nối Google Gemini API (model `Gemini 3.8 Flash`), hiển thị dạng nút nổi ở góc dưới bên phải website; API Key được cấu hình và bảo mật hoàn toàn phía máy chủ WordPress (không đưa lên GitHub).
