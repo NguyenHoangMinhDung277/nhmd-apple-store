@@ -38,7 +38,7 @@
 
 - Ảnh sản phẩm iPhone / MacBook / iPad / Phụ kiện: Nguồn chính thức từ Apple Newsroom / Apple.com (phục vụ mục đích học tập).
 - Ảnh home-page-cta-ipad, product-7 và logo DuxN: dùng từ thư viện WordPress hiện có; nguồn gốc ban đầu chưa xác minh.
-## 5. Hạng mục điểm cộng (+1đ)
+## 5. Hạng mục 
 
 - **Chatbot AI tư vấn Apple:** Tích hợp plugin AI Engine kết nối Google Gemini API (model `Gemini 3.8 Flash`), hiển thị dạng nút nổi ở góc dưới bên phải website; API Key được cấu hình và bảo mật hoàn toàn phía máy chủ WordPress (không đưa lên GitHub).
 - **Đóng góp mã nguồn mở (Pull Request):** https://github.com/firstcontributions/first-contributions/pull/129772
