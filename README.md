@@ -5,7 +5,7 @@
 
 ## 1. Thành viên nhóm & Phân công
 
-| STT | Họ và tên              | MSSV     | Phần phụ trách                                                               |
+| STT | Họ và tên              | MSSV     | Chức năng                                                               |
 | --- | ---                    | ---      | ---                                                                          |
 | 1   | Nguyễn Hoàng Minh Dũng |126000731 | Hạ tầng tên miền/HTTPS, WooCommerce, Custom Plugin, SEO, Bảo mật, Chatbot AI |
 
